@@ -209,6 +209,86 @@
       .hero-copy .btn{width:100%}
     }
 
+
+    /* Reference-led Vybe Tone homepage: cinematic black, violet and electric blue */
+    body{background:#020108;color:#fff;background-image:radial-gradient(ellipse at 12% 35%,rgba(126,0,255,.32),transparent 34%),radial-gradient(ellipse at 88% 58%,rgba(0,104,255,.27),transparent 38%),linear-gradient(180deg,#020108 0%,#070313 72%,#020108 100%)}
+    header{padding:0 0 0;min-height:0;background:radial-gradient(ellipse at 16% 46%,rgba(123,0,255,.22),transparent 45%),radial-gradient(ellipse at 88% 65%,rgba(0,117,255,.18),transparent 44%),#020108;border-bottom:0;overflow:hidden}
+    header:before{width:520px;height:680px;left:-210px;top:10%;opacity:.5;background:#7a00ff;filter:blur(90px)}
+    header:after{width:480px;height:620px;right:-190px;bottom:-5%;opacity:.42;background:#005dff;filter:blur(95px)}
+    nav{position:relative;padding:14px 0 12px;background:rgba(0,0,0,.65);border-bottom:1px solid rgba(151,0,255,.22);backdrop-filter:blur(12px)}
+    .navrow{align-items:center}
+    .brand{font-size:1.55rem;line-height:.92;letter-spacing:1px;font-weight:1000;text-shadow:0 2px 16px #6f00ff}
+    .brand:before{content:"♛";display:block;color:#fff;font-size:1.55rem;line-height:.85;text-align:center;margin-bottom:3px}
+    .brand span{display:block;color:#b400ff}
+    .navlinks{align-items:center;gap:clamp(12px,2.3vw,30px);font-size:.9rem;color:#f4efff}
+    .navlinks a{white-space:nowrap}
+    .navlinks a:last-child:after{content:"";display:inline-block;width:10px;height:10px;margin-left:9px;border-radius:50%;background:#19ed45;box-shadow:0 0 13px #19ed45}
+    .hero-grid{grid-template-columns:minmax(0,.93fr) minmax(0,1.07fr);gap:clamp(16px,3vw,44px);align-items:stretch;padding:18px 0 0;min-height:800px}
+    .hero-portrait{min-height:0;align-items:flex-end;overflow:visible}
+    .hero-portrait:before{inset:12% -12% 0;background:linear-gradient(135deg,rgba(162,0,255,.42),rgba(0,98,255,.3));filter:blur(65px)}
+    .hero-portrait img{height:clamp(600px,66vw,880px);max-width:100%;width:100%;object-fit:cover;object-position:center 12%;border-radius:0;mask-image:linear-gradient(to bottom,#000 0%,#000 92%,transparent 100%);filter:drop-shadow(0 0 30px rgba(111,0,255,.24))}
+    .hero-copy{padding:8px 0 34px;display:flex;flex-direction:column;justify-content:center;text-align:left}
+    .top-feature{order:0;width:100%;max-width:none;margin:0 0 46px;padding:17px 20px;border-radius:24px;gap:15px;background:linear-gradient(#05030c,#05030c) padding-box,linear-gradient(105deg,#a000ff,#315bff,#00baff) border-box;box-shadow:0 0 22px rgba(151,0,255,.24),0 0 26px rgba(0,125,255,.13);min-height:145px}
+    .top-feature .feature-icon{font-size:2.8rem;color:#b000ff}
+    .top-feature p{font-size:clamp(.84rem,1.2vw,1rem);line-height:1.45;margin:0 0 10px}
+    .top-feature .btn{padding:9px 28px;background:linear-gradient(100deg,#9b00ff,#453bff);font-size:.95rem}
+    .top-feature .feature-mark{font-size:.7rem;color:#ff9d21;white-space:nowrap}
+    .hero-copy .eyebrow{letter-spacing:5px;font-size:.8rem;color:#d15bff;margin-bottom:18px}
+    .hero-copy h1{font-size:clamp(4.3rem,8vw,7.6rem);line-height:.83;letter-spacing:-5px;margin:0 0 22px;font-weight:1000;color:#fff;text-shadow:0 5px 0 #26103c,0 0 28px rgba(138,0,255,.35)}
+    .hero-copy h1 span{display:block}
+    .hero-copy h1 span:first-child{color:#fff;background:linear-gradient(180deg,#fff 15%,#b8b8c7 58%,#fff 90%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+    .hero-copy h1 span:last-child{color:#b000ff;-webkit-text-fill-color:#b000ff;font-style:italic;text-shadow:0 5px 0 #4c087f,0 0 30px rgba(174,0,255,.55)}
+    .hero-copy .tagline{font-family:Georgia,serif;font-size:clamp(1.35rem,2.6vw,2.25rem);font-style:italic;font-weight:800;margin:0 0 10px}
+    .hero-copy .tagline span{color:#d000ff}
+    .hero-copy .intro{font-size:clamp(.95rem,1.3vw,1.12rem);line-height:1.5;color:#f0eafa;margin:0 0 24px}
+    .hero-copy .actions{display:flex;flex-direction:column;align-items:stretch;max-width:420px;gap:16px}
+    .hero-copy .btn{padding:16px 25px;text-align:center;font-size:1.05rem;background:linear-gradient(100deg,#a000ff,#3d39ff);box-shadow:0 0 25px rgba(143,0,255,.3)}
+    .hero-copy .btn.secondary{border:2px solid #9b00ff;background:rgba(0,0,0,.4)}
+    #music{padding:0 0 72px;background:radial-gradient(ellipse at 80% 60%,rgba(0,90,255,.17),transparent 40%),linear-gradient(180deg,#05020e,#03020a)}
+    #music .sectionhead{padding-top:26px;margin-bottom:28px}
+    #music .sectionhead .eyebrow{color:#c000ff;letter-spacing:6px;font-size:.9rem}
+    #music .sectionhead h2{font-size:clamp(2.5rem,5vw,4.2rem);font-weight:950}
+    #music .sectionhead p{color:#e3dced;font-size:1.05rem}
+    .track{background:rgba(8,4,19,.8);border:1px solid #7b00dd}
+    .social a{border:2px solid #8e00ec;border-radius:999px;background:rgba(4,1,12,.72);color:#fff}
+    footer{border-top:1px solid #7c00c9;background:#020108;color:#d4c9e5}
+    @media(max-width:760px){
+      .navrow{align-items:center}.brand{font-size:1.15rem}.navlinks{gap:8px 13px;font-size:.76rem;max-width:78%;justify-content:flex-end}
+      .hero-grid{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:10px;min-height:0;padding-top:10px}
+      .hero-portrait{min-height:560px;max-height:720px}
+      .hero-portrait img{height:clamp(560px,78vw,700px);object-position:48% 12%}
+      .top-feature{padding:12px 10px;gap:7px;margin-bottom:28px;min-height:0;border-radius:17px}
+      .top-feature .feature-icon{font-size:1.65rem}
+      .top-feature .feature-mark{font-size:.55rem}
+      .top-feature p{font-size:.73rem}
+      .top-feature .btn{padding:7px 15px;font-size:.8rem}
+      .hero-copy .eyebrow{font-size:.58rem;letter-spacing:2px;margin-bottom:12px}
+      .hero-copy h1{font-size:clamp(2.8rem,8vw,4.5rem);letter-spacing:-2px;margin-bottom:13px}
+      .hero-copy .tagline{font-size:1.1rem}
+      .hero-copy .intro{font-size:.78rem;margin-bottom:14px}
+      .hero-copy .actions{gap:10px}
+      .hero-copy .btn{font-size:.78rem;padding:11px 10px}
+      #music{padding-bottom:48px}
+    }
+    @media(max-width:520px){
+      .navrow{align-items:flex-start}.brand{font-size:1rem}.navlinks{max-width:75%;gap:7px 10px;font-size:.7rem}
+      .hero-grid{grid-template-columns:1fr;gap:0;padding-top:8px}
+      .hero-portrait{position:absolute;left:-5%;top:155px;width:58%;height:560px;min-height:0;opacity:.82;z-index:0}
+      .hero-portrait img{height:560px;object-position:48% 10%;mask-image:linear-gradient(to bottom,#000 0%,#000 78%,transparent 100%)}
+      .hero-copy{position:relative;z-index:1;min-height:620px;padding:0 0 30px 42%;justify-content:flex-start}
+      .top-feature{margin:0 0 48px 0;width:100%;padding:12px 8px;min-height:120px}
+      .top-feature .feature-icon{font-size:1.3rem}
+      .top-feature .feature-mark{display:none}
+      .top-feature p{font-size:.7rem}
+      .top-feature .btn{font-size:.75rem;padding:7px 13px}
+      .hero-copy .eyebrow{font-size:.58rem;letter-spacing:2px}
+      .hero-copy h1{font-size:clamp(2.5rem,12vw,4rem);letter-spacing:-2px}
+      .hero-copy .tagline{font-size:1.15rem}
+      .hero-copy .intro{font-size:.8rem}
+      .hero-copy .actions{max-width:none}
+      .hero-copy .btn{font-size:.76rem;padding:11px 8px}
+    }
+
   </style>
 </head>
 <body>
@@ -217,14 +297,14 @@
       <a class="brand" href="#top">VYBE <span>TONE</span></a>
       <div class="navlinks"><a href="#music">♫ Music</a><a href="#more">More tracks</a><a href="kenyan-urbantone-2015-2027.html">Kenyan UrbanTone 2015–2027</a><a href="#connect">Connect</a></div>
     </div></nav>
+    <div class="wrap hero-grid">
+      <div class="hero-portrait"><img src="assets/vybetone-hero.webp?v=2" alt="Vybe Tone in a black suit against a dramatic purple and blue Nairobi skyline" width="440" height="650" fetchpriority="high"></div>
+      <div class="hero-copy">
     <div class="wrap top-feature" aria-label="Official Vybe Tone Mdundo artist profile">
       <div class="feature-icon" aria-hidden="true">🎧</div>
       <div><p>Find the official Vybe Tone artist profile, stream tracks and discover music available on Mdundo.</p><a class="btn" href="https://mdundo.com/a/10021" target="_blank" rel="noopener">Listen on Mdundo ↗</a></div>
       <div class="feature-mark">MDUNDO</div>
     </div>
-    <div class="wrap hero-grid">
-      <div class="hero-portrait"><img src="assets/vybetone-hero.webp" alt="Vybe Tone in a black suit against a dramatic purple and blue Nairobi skyline"></div>
-      <div class="hero-copy">
         <div class="eyebrow">Nairobi sound • African energy</div>
         <h1><span>VYBE</span><span>TONE</span></h1>
         <p class="tagline">Music That <span>Moves Africa.</span></p>

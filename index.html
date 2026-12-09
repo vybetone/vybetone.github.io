@@ -2,140 +2,143 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-
-  <!-- GOOGLE SEARCH CONSOLE VERIFICATION -->
-  <meta name="google-site-verification" content="nVsxC4MR2PVYqMVBP5WPBzOQQ2NfjLZztre9CP4OwH4" />
-
-  <!-- SEO META -->
-  <title>Vybe Tone | Kenyan Drill, Afro Hip Hop & Dancehall Artist</title>
-
-  <meta name="description" content="Official website of Vybe Tone, a Nairobi-based Afro, Dancehall, Drill and Hip Hop artist.">
-
-  <meta name="keywords" content="Vybe Tone, Kenyan drill artist, Afro hip hop Kenya, Dancehall Kenya, Nairobi artist, Vybe Tone music">
-
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+  <meta name="theme-color" content="#080611">
+  <meta name="description" content="Vybe Tone — Nairobi-born African sound. Discover released music, official videos and the latest sounds from Vybe Tone.">
+  <meta name="keywords" content="Vybe Tone, Dem Wa Mbogi, Kabaran, Songa, Evil, No Limit, So Much, Kenyan music, Nairobi music, Afro dancehall">
+  <meta property="og:title" content="Vybe Tone | Music That Moves Africa">
+  <meta property="og:description" content="Explore released music and official videos from Vybe Tone.">
+  <meta property="og:type" content="website">
+  <title>Vybe Tone | Music That Moves Africa</title>
   <style>
-    *{
-      margin:0;
-      padding:0;
-      box-sizing:border-box;
-    }
-
-    body{
-      font-family:'Segoe UI',Arial,sans-serif;
-      background: radial-gradient(circle at top,#111 0%,#000 70%);
-      color:#fff;
-      text-align:center;
-      overflow-x:hidden;
-    }
-
-    header{
-      min-height:100vh;
-      display:flex;
-      flex-direction:column;
-      justify-content:center;
-      align-items:center;
-      padding:40px 20px;
-    }
-
-    h1{
-      font-size:4rem;
-      letter-spacing:5px;
-      margin-bottom:20px;
-      text-transform:uppercase;
-    }
-
-    .tagline{
-      max-width:750px;
-      font-size:1.15rem;
-      line-height:1.8;
-      opacity:0.88;
-      margin-bottom:45px;
-    }
-
-    .links{
-      display:flex;
-      flex-wrap:wrap;
-      justify-content:center;
-      gap:15px;
-    }
-
-    .links a{
-      text-decoration:none;
-      color:#fff;
-      border:1px solid #666;
-      padding:14px 32px;
-      border-radius:40px;
-      transition:0.3s ease;
-      font-weight:600;
-      letter-spacing:1px;
-    }
-
-    .links a:hover{
-      background:#fff;
-      color:#000;
-      transform:scale(1.05);
-      border-color:#fff;
-    }
-
-    footer{
-      padding:25px;
-      font-size:13px;
-      opacity:0.6;
-    }
-
-    @media(max-width:768px){
-      h1{
-        font-size:2.7rem;
-      }
-
-      .tagline{
-        font-size:1rem;
-      }
-
-      .links a{
-        width:85%;
-      }
-    }
+    :root{--bg:#080611;--panel:#120e20;--panel2:#1a1230;--purple:#8b3dff;--blue:#16b9ff;--text:#f7f4ff;--muted:#b7afc9;--line:#302347}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:Inter,Segoe UI,Arial,sans-serif;background:radial-gradient(ellipse at 50% -15%,#241044 0%,var(--bg) 48%);color:var(--text);line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1120px,92%);margin:auto}
+    header{min-height:78vh;display:flex;align-items:center;position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+    header:before,header:after{content:"";position:absolute;border-radius:50%;filter:blur(70px);opacity:.25;pointer-events:none}
+    header:before{width:340px;height:340px;background:var(--purple);top:5%;left:-120px}
+    header:after{width:300px;height:300px;background:var(--blue);right:-100px;bottom:-80px}
+    nav{position:absolute;top:0;left:0;right:0;z-index:2;padding:22px 0}
+    .navrow{display:flex;justify-content:space-between;align-items:center;gap:18px}
+    .brand{font-weight:950;letter-spacing:2px;font-size:1.15rem}
+    .brand span{color:var(--blue)}
+    .navlinks{display:flex;gap:24px;color:var(--muted);font-size:.92rem}
+    .hero{position:relative;z-index:1;padding:110px 0 70px;text-align:center;width:100%}
+    .eyebrow{color:#bda1ff;text-transform:uppercase;letter-spacing:4px;font-size:.76rem;font-weight:800}
+    h1{font-size:clamp(3rem,9vw,6.8rem);line-height:.98;letter-spacing:-3px;margin:18px 0;background:linear-gradient(100deg,#fff 20%,#b68aff 55%,#39caff 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .hero p{max-width:700px;margin:0 auto 30px;color:#d0c8df;font-size:clamp(1rem,2vw,1.2rem)}
+    .actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-block;padding:13px 24px;border-radius:999px;font-weight:800;border:1px solid var(--line);background:linear-gradient(100deg,var(--purple),#4d5cff);color:#fff}
+    .btn.secondary{background:transparent;border-color:#66548a}
+    section{padding:76px 0}
+    .sectionhead{text-align:center;margin-bottom:34px}
+    .sectionhead h2{font-size:clamp(1.8rem,4vw,2.7rem);margin-bottom:8px}
+    .sectionhead p{color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+    .track{background:linear-gradient(150deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:transform .2s,border-color .2s}
+    .track:hover{transform:translateY(-5px);border-color:var(--blue)}
+    .track img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#211735}
+    .trackbody{padding:17px}
+    .track h3{font-size:1.08rem;margin-bottom:4px}
+    .track p{color:var(--muted);font-size:.88rem;margin-bottom:13px}
+    .watch{color:#8bdfff;font-weight:800;font-size:.9rem}
+    .archive{background:linear-gradient(180deg,transparent,#100a1c 18%,#100a1c 82%,transparent)}
+    .list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:900px;margin:auto}
+    .list a{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:14px 17px;border:1px solid var(--line);border-radius:12px;background:#151025}
+    .list a:hover{border-color:var(--purple);background:#1d1532}
+    .list small{color:var(--muted);white-space:nowrap}
+    .social{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:24px}
+    .social a{border:1px solid var(--line);padding:10px 18px;border-radius:999px;color:#ddd4ef}
+    .social a:hover{border-color:var(--blue);color:#fff}
+    footer{border-top:1px solid var(--line);padding:28px 0;text-align:center;color:var(--muted);font-size:.88rem}
+    @media(max-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.navlinks{gap:12px;font-size:.82rem}.list{grid-template-columns:1fr}}
+    @media(max-width:520px){header{min-height:72vh}.navrow{align-items:flex-start}.navlinks{gap:10px;flex-wrap:wrap;justify-content:flex-end}.grid{grid-template-columns:1fr}.hero{padding-top:125px}section{padding:58px 0}}
   </style>
 </head>
-
 <body>
-
-  <header>
-
-    <h1>Vybe Tone</h1>
-
-    <div class="tagline">
-      Vybe Tone is a raw voice from Nairobi, blending Afro, Dancehall, Drill, and Hip Hop with street energy, hard bars, and real stories.
+  <header id="top">
+    <nav><div class="wrap navrow">
+      <a class="brand" href="#top">VYBE <span>TONE</span></a>
+      <div class="navlinks"><a href="#music">Music</a><a href="#more">More tracks</a><a href="#connect">Connect</a></div>
+    </div></nav>
+    <div class="wrap hero">
+      <div class="eyebrow">Nairobi sound • African energy</div>
+      <h1>VYBE TONE</h1>
+      <p>Music That Moves Africa. Discover the released sounds, official videos and collaborations from Nairobi to the world.</p>
+      <div class="actions">
+        <a class="btn" href="https://youtube.com/@vybetone" target="_blank" rel="noopener">Watch on YouTube</a>
+        <a class="btn secondary" href="#music">Explore the music</a>
+      </div>
     </div>
-
-    <div class="links">
-
-      <a href="https://youtube.com/@vybetone" target="_blank">
-        YouTube
-      </a>
-
-      <a href="https://www.tiktok.com/@vybe_tone?_t=8_tez9RZLMRZQ" target="_blank">
-        TikTok
-      </a>
-
-      <a href="https://www.instagram.com/vybe_tone?igsh=OGIzdn5mcXQ2b2lt" target="_blank">
-        Instagram
-      </a>
-
-      <a href="https://www.facebook.com/share/14j6Cwm28Uy/" target="_blank">
-        Facebook
-      </a>
-
-    </div>
-
   </header>
 
-  <footer>
-    © 2025 Vybe Tone · Official Artist Website
-  </footer>
+  <main>
+    <section id="music">
+      <div class="wrap">
+        <div class="sectionhead"><div class="eyebrow">The releases</div><h2>Featured music</h2><p>Selected released tracks from the official Vybe Tone YouTube channel.</p></div>
+        <div class="grid">
+          <article class="track"><a href="https://youtu.be/JJD21r3dUtk" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/JJD21r3dUtk/hqdefault.jpg" alt="Dem Wa Mbogi YouTube thumbnail"><div class="trackbody"><h3>Dem Wa Mbogi</h3><p>Nairobi street sound • DNF</p><span class="watch">Watch on YouTube ↗</span></div></a></article>
+          <article class="track"><a href="https://youtu.be/EUxTVj3xymA" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/EUxTVj3xymA/hqdefault.jpg" alt="Kabaran official video thumbnail"><div class="trackbody"><h3>Kabaran</h3><p>The Sound Of Urban Dancehall</p><span class="watch">Watch on YouTube ↗</span></div></a></article>
+          <article class="track"><a href="https://youtu.be/Mg7JfWfia7M" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/Mg7JfWfia7M/hqdefault.jpg" alt="Songa music video thumbnail"><div class="trackbody"><h3>Songa</h3><p>Musvic x Vybe Tone</p><span class="watch">Watch on YouTube ↗</span></div></a></article>
+          <article class="track"><a href="https://youtu.be/gXsqOk0X0nE" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/gXsqOk0X0nE/hqdefault.jpg" alt="Evil music video thumbnail"><div class="trackbody"><h3>Evil</h3><p>Vybe Tone</p><span class="watch">Watch on YouTube ↗</span></div></a></article>
+          <article class="track"><a href="https://youtu.be/mk8FwWstlF0" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/mk8FwWstlF0/hqdefault.jpg" alt="No Limit music video thumbnail"><div class="trackbody"><h3>No Limit</h3><p>Kasper KT x Vybe Tone</p><span class="watch">Watch on YouTube ↗</span></div></a></article>
+          <article class="track"><a href="https://youtu.be/jAjEzvvt-l4" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/jAjEzvvt-l4/hqdefault.jpg" alt="So Much official video thumbnail"><div class="trackbody"><h3>So Much</h3><p>Official video</p><span class="watch">Watch on YouTube ↗</span></div></a></article>
+        </div>
+      </div>
+    </section>
 
+    <section class="archive" id="more">
+      <div class="wrap">
+        <div class="sectionhead"><div class="eyebrow">From the channel archive</div><h2>More music</h2><p>More public music uploads and collaborations found in the channel audit.</p></div>
+        <div class="list">
+          <a href="https://youtu.be/xv2_INeRlHs" target="_blank" rel="noopener"><span>Bad — Vybe Tone x Musvicking</span><small>Watch ↗</small></a>
+          <a href="https://youtu.be/thMHFUXaI58" target="_blank" rel="noopener"><span>Form — Vybe Tone</span><small>Watch ↗</small></a>
+          <a href="https://youtu.be/fcPVrbx4L78" target="_blank" rel="noopener"><span>Mororo</span><small>Watch ↗</small></a>
+          <a href="https://youtu.be/DBE92z3hJzY" target="_blank" rel="noopener"><span>What Am I Gonna Do?</span><small>Watch ↗</small></a>
+          <a href="https://youtu.be/F9uq35q_5Ak" target="_blank" rel="noopener"><span>Kudunda — Vybe x King Zoma</span><small>Watch ↗</small></a>
+          <a href="https://youtu.be/1o0wUs_49mk" target="_blank" rel="noopener"><span>Empire</span><small>Watch ↗</small></a>
+          <a href="https://youtu.be/3Hu55Od9U0A" target="_blank" rel="noopener"><span>Njoo — Vybe x Musvicking</span><small>Watch ↗</small></a>
+          <a href="https://youtu.be/uSIOcBRKbNo" target="_blank" rel="noopener"><span>Every Ghetto Youth Is a Star — Vybe x Musvic x OxyG</span><small>Watch ↗</small></a>
+          <a href="https://youtu.be/sOlkO8tK2sI" target="_blank" rel="noopener"><span>All That She Wants</span><small>Watch ↗</small></a>
+          <a href="https://youtu.be/D16jWUDQQ2k" target="_blank" rel="noopener"><span>Nikisema Bye</span><small>Watch ↗</small></a>
+          <a href="https://youtu.be/W_fDXvBwfKc" target="_blank" rel="noopener"><span>Ni Rahisi</span><small>Watch ↗</small></a>
+          <a href="https://youtu.be/_qCRsxfjudc" target="_blank" rel="noopener"><span>Money Money</span><small>Watch ↗</small></a>
+          <a href="https://youtu.be/Zz2bYPF4WRk" target="_blank" rel="noopener"><span>As Long As I Got You</span><small>Watch ↗</small></a>
+          <a href="https://youtu.be/WM_eslrzkYg" target="_blank" rel="noopener"><span>Enemy</span><small>Watch ↗</small></a>
+          <a href="https://youtu.be/aSjmTTD1V-0" target="_blank" rel="noopener"><span>Twinkle</span><small>Watch ↗</small></a>
+          <a href="https://youtu.be/yNjt68DM9SI" target="_blank" rel="noopener"><span>Lover</span><small>Watch ↗</small></a>
+          <a href="https://youtu.be/5pSmpUdMujg" target="_blank" rel="noopener"><span>Mama</span><small>Watch ↗</small></a>
+          <a href="https://youtu.be/ni8Hhrx7Pg0" target="_blank" rel="noopener"><span>So Fine</span><small>Watch ↗</small></a>
+          <a href="https://youtu.be/kJVl8gI35S8" target="_blank" rel="noopener"><span>Wanatii — Official Video</span><small>Watch ↗</small></a>
+          <a href="https://youtu.be/vARz2Z6TfvE" target="_blank" rel="noopener"><span>Pray</span><small>Watch ↗</small></a>
+          <a href="https://youtu.be/wgQiEBP65qQ" target="_blank" rel="noopener"><span>Dedication</span><small>Watch ↗</small></a>
+          <a href="https://youtu.be/MGPUo1T0D58" target="_blank" rel="noopener"><span>Mdogo Mdogo — Vybe Tone x Rosan M.</span><small>Watch ↗</small></a>
+          <a href="https://youtu.be/sL8ALvpqkg0" target="_blank" rel="noopener"><span>Dhokisa</span><small>Watch ↗</small></a>
+          <a href="https://youtu.be/fzQvh4rcg5w" target="_blank" rel="noopener"><span>Tick</span><small>Watch ↗</small></a>
+          <a href="https://youtu.be/5pSmpUdMujg" target="_blank" rel="noopener"><span>Vybe Don — Mama</span><small>Watch ↗</small></a>
+          <a href="https://youtu.be/sZY7cOYQ0eo" target="_blank" rel="noopener"><span>Vybe-Pete</span><small>Watch ↗</small></a>
+          <a href="https://youtu.be/gAWmzKaj_1w" target="_blank" rel="noopener"><span>Freestyle</span><small>Watch ↗</small></a>
+          <a href="https://youtu.be/5pSmpUdMujg" target="_blank" rel="noopener"><span>Vybe Don — Mama</span><small>Watch ↗</small></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="connect">
+      <div class="wrap sectionhead">
+        <div class="eyebrow">Stay connected</div><h2>Follow Vybe Tone</h2>
+        <p>Follow the journey and catch every new release on the official channels.</p>
+        <div class="social">
+          <a href="https://youtube.com/@vybetone" target="_blank" rel="noopener">YouTube</a>
+          <a href="https://www.tiktok.com/@vybe_tone?_t=8_tez9RZLMRZQ" target="_blank" rel="noopener">TikTok</a>
+          <a href="https://www.instagram.com/vybe_tone?igsh=OGIzdn5mcXQ2b2lt" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.facebook.com/share/14j6Cwm28Uy/" target="_blank" rel="noopener">Facebook</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap">© 2026 Vybe Tone. Music That Moves Africa.</div></footer>
 </body>
 </html>
